@@ -1,0 +1,19 @@
+<div class="login-contain">
+  <h1>Нэвтрэх</h1>
+  <div class="inp">
+    <form [formGroup]="checkAuth">
+      <label for=""
+        >Нэвтрэх нэр
+        <input type="text" formControlName="email" />
+      </label>
+      <label for=""
+        >Нууц үг
+        <input type="password" formControlName="password" />
+      </label>
+    </form>
+    <button (click)="onLogin()">Нэвтрэх</button>
+    <p>
+      хэрэв та бүртгэлгүй бол <a href="register"> энд </a> дарж бүртгүүлнэ үү.
+    </p>
+  </div>
+</div>

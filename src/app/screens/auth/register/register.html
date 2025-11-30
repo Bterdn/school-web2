@@ -1,0 +1,27 @@
+<div class="register-contain">
+  <h1>Бүртгүүлэх</h1>
+  <form [formGroup]="createUser">
+    <label>
+      нэр
+      <input type="text" formControlName="name" />
+    </label>
+    <label>
+      Төрөл
+      <input type="number" formControlName="role" />
+    </label>
+    <label>
+      майл хаяг
+      <input type="email" formControlName="email" />
+    </label>
+    <label>
+      анги
+      <input type="text" formControlName="class" />
+    </label>
+    <label>
+      нууц үг
+      <input type="password" formControlName="password" />
+    </label>
+  </form>
+  <button (click)="onRegister()" >Бүртгүүлэх</button>
+  <p>хэрэв та Бүртгүүлсэн бол <a href="login"> энд</a> дарж нэвтрэнэ үү.</p>
+</div>

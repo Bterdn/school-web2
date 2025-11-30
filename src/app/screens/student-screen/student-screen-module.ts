@@ -2,17 +2,21 @@ import { NgModule } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { StudentScreen } from './student-screen';
 import { RouterModule, Routes } from '@angular/router';
+import { Attendance } from './attendance/attendance';
+import { LessSchedule } from './less-schedule/less-schedule';
 
 const routes: Routes = [
   {
     path: '',
-    redirectTo: 'student',
+    redirectTo: 'lesson',
     pathMatch: 'full',
   },
   {
-    path: '',
+    path: 'lesson',
     component: StudentScreen,
   },
+  { path: 'attendance', component: Attendance },
+  { path: 'lesson-schedule', component: LessSchedule },
 ];
 
 @NgModule({

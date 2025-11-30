@@ -3,8 +3,12 @@ import { Routes } from '@angular/router';
 import { NotFound } from './not-found/not-found';
 import { Layout } from './layout/layout';
 import { authGuard } from './core/auth-guard';
+import { Login } from './screens/auth/login/login';
+import { Register } from './screens/auth/register/register';
 
 export const routes: Routes = [
+  { path: 'login', component: Login },
+  { path: 'register', component: Register },
   {
     path: '',
     component: Layout,
